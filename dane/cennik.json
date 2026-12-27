@@ -1,0 +1,19 @@
+{
+  "waluta": "PLN",
+  "pozycje": {
+    "MALOWANIE_M2": {"cena": 45, "kategoria": "budynek", "ruchomosc": false},
+    "PANELE_M2": {"cena": 130, "kategoria": "budynek", "ruchomosc": false},
+    "SUFIT_M2": {"cena": 80, "kategoria": "budynek", "ruchomosc": false},
+    "OSUSZANIE_DZIEN": {"cena": 90, "kategoria": "budynek", "ruchomosc": false},
+    "SZYBA_M2": {"cena": 250, "kategoria": "budynek", "ruchomosc": false},
+    "DACH_M2": {"cena": 160, "kategoria": "budynek", "ruchomosc": false},
+    "ZAMEK": {"cena": 450, "kategoria": "budynek", "ruchomosc": false},
+    "LAPTOP": {"cena": 3500, "kategoria": "elektronika", "ruchomosc": true},
+    "TELEWIZOR": {"cena": 2800, "kategoria": "elektronika", "ruchomosc": true},
+    "TELEFON": {"cena": 2000, "kategoria": "elektronika", "ruchomosc": true},
+    "LODOWKA": {"cena": 2500, "kategoria": "agd", "ruchomosc": true},
+    "PRALKA": {"cena": 1900, "kategoria": "agd", "ruchomosc": true},
+    "ROWER": {"cena": 2200, "kategoria": "sport", "ruchomosc": true},
+    "BIZUTERIA": {"cena": 1500, "kategoria": "bizuteria", "ruchomosc": true}
+  }
+}
