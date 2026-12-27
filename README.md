@@ -59,7 +59,7 @@ bo szablon `obsluz_szkode` podaje otwarte okno jako przykład do weryfikacji. Cz
 Szkody SZK-011 do SZK-014 dopisano po pierwszym teście 10 szkód, bez zmiany reguł i promptów.
 Do testu wyłączono pamięć i przeszukiwanie czatów w Claude. Mała próba, więc wynik nie dowodzi ogólnej jakości.
 
-![Wynik testów: pytest 26 passed i ocena.py 13 z 14](wyniki-testow.png)
+![Wynik testów: pytest 26 passed i ocena.py 13 z 14](wyniki_testow.png)
 
 ## Awaria
 Gdy Claude albo serwer nie działa, likwidator obsługuje sprawę ręcznie na podstawie `dane/owu.md` i `dane/cennik.json`.
