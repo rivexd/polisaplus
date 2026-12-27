@@ -41,7 +41,7 @@ Na macOS kroki są te same; uv: https://docs.astral.sh/uv/getting-started/instal
 - Wyniki testu modelu: `uv run python ocena.py` (punkt odniesienia: `uv run python ocena.py --reguly`)
 - Czyszczenie przed nową próbą: `uv run python zatwierdz.py --wyczysc`
 
-## Dopisanie własnej szkody 
+## Dopisanie własnej szkody
 Serwer czyta `dane/szkody.json` przy każdym wywołaniu, więc restart nie jest potrzebny.
 1. Otwórz `dane/szkody.json`, skopiuj cały blok jednej szkody (od `{` do `}`) i wklej go na końcu listy, przed ostatnim `]`.
    Poprzedni blok musi kończyć się przecinkiem.
@@ -58,6 +58,8 @@ Same reguły bez modelu: 12 z 14. Jedyna rozbieżność to SZK-008 (otwarte okno
 bo szablon `obsluz_szkode` podaje otwarte okno jako przykład do weryfikacji. Człowiek zatwierdził odmowę (§6.2 OWU).
 Szkody SZK-011 do SZK-014 dopisano po pierwszym teście 10 szkód, bez zmiany reguł i promptów.
 Do testu wyłączono pamięć i przeszukiwanie czatów w Claude. Mała próba, więc wynik nie dowodzi ogólnej jakości.
+
+![Wynik testów: pytest 26 passed i ocena.py 13 z 14](wyniki-testow.png)
 
 ## Awaria
 Gdy Claude albo serwer nie działa, likwidator obsługuje sprawę ręcznie na podstawie `dane/owu.md` i `dane/cennik.json`.
