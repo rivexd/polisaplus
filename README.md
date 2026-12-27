@@ -41,7 +41,7 @@ Na macOS kroki są te same; uv: https://docs.astral.sh/uv/getting-started/instal
 - Wyniki testu modelu: `uv run python ocena.py` (punkt odniesienia: `uv run python ocena.py --reguly`)
 - Czyszczenie przed nową próbą: `uv run python zatwierdz.py --wyczysc`
 
-## Dopisanie własnej szkody (np. na obronie)
+## Dopisanie własnej szkody 
 Serwer czyta `dane/szkody.json` przy każdym wywołaniu, więc restart nie jest potrzebny.
 1. Otwórz `dane/szkody.json`, skopiuj cały blok jednej szkody (od `{` do `}`) i wklej go na końcu listy, przed ostatnim `]`.
    Poprzedni blok musi kończyć się przecinkiem.
